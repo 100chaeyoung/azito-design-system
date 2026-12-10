@@ -12,7 +12,7 @@
 .ph{position:relative;width:360px;height:640px;overflow:hidden;background:#1C1E22}
 .ph *{box-sizing:border-box}
 .ph .dk{position:absolute;inset:0;background:radial-gradient(90% 45% at 50% 25%,rgba(0,181,133,.28),rgba(0,181,133,.08) 55%,rgba(28,30,34,0) 80%)}
-.ph .br{position:absolute;inset:0;background:radial-gradient(60% 40% at 0% 0%,#FBE8E8,rgba(251,232,232,0) 100%),radial-gradient(55% 45% at 100% 45%,#8FE6F5,rgba(143,230,245,0) 100%),radial-gradient(60% 40% at 55% 85%,#93E8F4,rgba(147,232,244,0) 100%),radial-gradient(50% 35% at 0% 100%,#CFFDF2,rgba(207,253,242,0) 100%),#E8FAF6;background-size:150% 150%;background-position:100% 80%;background-repeat:no-repeat}
+.ph .br{position:absolute;inset:0;background:#E6FFF8 url(bg.jpg) center top/360px 720px no-repeat}
 @keyframes brdrift{0%{background-position:0% 0%}25%{background-position:60% 30%}50%{background-position:100% 80%}75%{background-position:40% 100%}100%{background-position:0% 0%}}
 .ph .x{position:absolute;left:16px;top:26px;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;z-index:9}
 .ph .ttl{position:absolute;left:0;right:0;top:192px;text-align:center;color:#F3F5F7;z-index:8}
