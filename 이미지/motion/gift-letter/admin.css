@@ -48,7 +48,7 @@
 .ph .pst{position:absolute;left:148px;top:363px;width:66px;height:66px;z-index:7;pointer-events:none;opacity:0}
 .ph .pst{will-change:transform}.ph .pst .pfx{position:absolute;inset:0;filter:drop-shadow(0 8.8px 17.6px rgba(96,97,112,.16)) drop-shadow(0 2.2px 4.4px rgba(40,41,61,.04))}
 .ph .pst .pc{position:absolute;inset:0;border-radius:50%;background:#FFFFFF}
-.ph .pst .pc::after{content:'';position:absolute;inset:3px;border-radius:50%;background:url(logo.webp) center/cover}
+.ph .pst .pc::after{content:'';position:absolute;inset:3.3px;border-radius:50%;background:url(logo.webp) center/cover}
 .ph .pst .pc,.ph .pst .pf{-webkit-mask-image:linear-gradient(to bottom right,#000 50%,transparent 50%);mask-image:linear-gradient(to bottom right,#000 50%,transparent 50%);-webkit-mask-size:132px 132px;mask-size:132px 132px;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
 .ph .pst .pc{-webkit-mask-position:-8.0px -8.0px;mask-position:-8.0px -8.0px}
 .ph .pst .pf{position:absolute;inset:0;z-index:2;border-radius:50%;clip-path:none;background:radial-gradient(circle at 70% 70%,#F3F5F7 0%,#E0E2E6 55%,#C1C5CD 100%);filter:drop-shadow(-2px -2px 3px rgba(0,0,0,.22));transform:translate(50.0px,50.0px);-webkit-mask-position:-58.0px -58.0px;mask-position:-58.0px -58.0px}
